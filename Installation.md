@@ -1,0 +1,1 @@
+*Continuous Delivery for Digital Goods and Downloads* requires an S3-compatible object store in which your downloadable artifacts are stored. It supports the WordPress plug-ins [Download Monitor](https://wordpress.org/plugins/download-monitor/) and [Easy Digital Downloads](https://wordpress.org/plugins/easy-digital-downloads/).
